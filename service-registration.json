@@ -6,7 +6,8 @@
       "telemetry_property": {
         "slug": "openfin8-ca",
         "name": "OpenFin8:CA Telemetry"
-      }
+      },
+      "exposure": "internal"
     }
   ]
 }
