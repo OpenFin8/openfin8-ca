@@ -120,7 +120,7 @@ pre-building speculative machinery:
    the `recipients` registry leave room for a
    `registration_authority` config (today: DCR-direct at the
    provider's AS, unchanged).
-2. **Language obligations** - the consent RFW screens
+2. **Language obligations** - the consent SDUI screens
    (`ConsentScreens` trait) accept locale parameters; the Canadian
    profile will require bilingual (EN/FR) consent wording. The
    `scope_labels` hook takes a locale argument at the trait level

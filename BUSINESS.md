@@ -33,7 +33,7 @@ consumes as a data recipient. It delivers:
 | 4 | Notifications | HMAC-signed webhook subscriptions + polling feed |
 | 5 | Discovery | Capability, availability, certification metrics, operation-support statements |
 | 6 | Recipient surfaces | `/v1/recipient/*`: provider discovery, consent start (DCR + PAR), connection list/detail, delegated account + transaction reads, refresh, revocation |
-| 7 | Hosted consent UI | The RFW screens (scope list, account selection, approve/deny) the platform's consent host renders |
+| 7 | Hosted consent UI | The SDUI screens (scope list, account selection, approve/deny) the platform's consent host renders |
 | 8 | Admin console | Provider profile, recipients, consents, CSDF, settings + the policy studio |
 | 9 | Events | 16 outbound types (`openfin8:ca:*`) |
 | 10 | Health | Fleet supervision surface |
