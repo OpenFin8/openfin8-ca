@@ -1,7 +1,6 @@
 # OpenFin8:CA - README
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/OpenFin8/openfin8-ca/blob/main/LICENSE)
-[![Built with Rust](https://img.shields.io/badge/Built%20with%20Rust-orange.svg)](https://www.rust-lang.org/)
 [![Docs](https://img.shields.io/badge/docs/read-3aa757.svg)](https://bank8.dev/docs/services/open-ca)
 [![Website](https://img.shields.io/badge/website-bank8.dev-1a73e8.svg)](https://bank8.dev)
 
@@ -13,7 +12,7 @@ consumer-driven-banking adapter over the shared FDX wire.
 
 ## Summary
 
-OpenFin8:CA is a Rust service that plays the FDX **data provider**
+OpenFin8:CA is a service that plays the FDX **data provider**
 role for the Canadian consumer-driven-banking market: it serves
 consented account/transaction/
 statement data to registered recipients over the `/fdx/v{major}/*`
